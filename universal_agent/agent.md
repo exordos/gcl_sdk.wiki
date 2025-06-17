@@ -110,7 +110,7 @@ One of ideas of the Universal Agent is to use drivers to interact with the data 
 
 [Fact driver interface](https://github.com/infraguys/gcl_sdk/blob/master/gcl_sdk/agents/universal/drivers/base.py#L62)
 
-Look at [quick start guide](capability_driver_quick_start.md) for capability driver and [quick start guide](fact_driver_quick_start.md) for fact driver.
+Look at [quick start guide](capability_driver_quick_start) for capability driver and [quick start guide](fact_driver_quick_start) for fact driver.
 
 ## Drivers
 
