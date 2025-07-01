@@ -1,9 +1,9 @@
 # Universal Agent
 
-The Universal Agent is a ompound term that refers to a collection of services, tools, models. The main components of the Universal Agent are:
+The Universal Agent is a compound term that refers to a collection of services, tools, models. The main components of the Universal Agent are:
 
-- Universal Agent service
-- Universal scheduler service
+- Universal Agent service.
+- Universal scheduler service.
 - Common high level models such as `Resource`, `TargetResource`, `Payload` and others.
 - Logic of hashes calculation using fast hash algorithms `xxh3_64`.
 - Interfaces for Capability and Fact drivers.
