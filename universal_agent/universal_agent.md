@@ -120,6 +120,12 @@ Look at [quick start guide](capability_driver_quick_start) for capability driver
 
 ### Metadata driver
 
+Metadata driver handles models that partly are placed into the metafile. This driver is useful when it's not possible to get all necessary information from the data plane. For instance, configuration files. There are hundreds or thousands of them in the system. How to know which files should be handled by the driver? A `meta file` may be used for this purpose. This file contains some meta information such path, uuid and so on but this file does not contain the information that can be fetched from the data plane. Particular models should be derived from `MetaDataPlaneModel` to work properly with the driver.
+
+#### SSHKeyCapabilityDriver
+
+The driver handles SSH keys on the host. The `SSHKeyCapabilityDriver` is derived from `MetaFileStorageAgentDriver`. The main data plane model is `SSHKey`, it's derived from `MetaDataPlaneModel`. The meta file is located at `/var/lib/genesis/universal_agent/ssh_key_meta.json`.
+
 ### Direct driver
 
 ## Clients
