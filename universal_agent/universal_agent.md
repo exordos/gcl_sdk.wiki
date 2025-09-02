@@ -75,6 +75,8 @@ Almost the same as `Resource` but it's used as a target resource. Additonal fiel
 
 - *agent* - agent uuid that will handle this resource.
 - *master* - reference to the master resource if it exists.
+- *master_hash* - hash of the master resource.
+- *master_full_hash* - full hash of the master resource.
 - *tracked_at* - timestamp when the resource was tracked. It's useful to track actuality of the resource.
 
 ### Payload
